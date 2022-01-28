@@ -133,8 +133,9 @@ One Application Programming Interface (API) which resembles our CookBook is Food
 [Project link](https://www.programmableweb.com/api/food)
 
 This API provides user a way to search and analyze recepies using ”normal” language. Searching for recipies by either nutritional values or ingredients and gaining information of the search such as the cost of the complete recipe. <br>
-The Spoonaculars Food API is based on REST. 
----
+The Spoonaculars Food API is based on REST.
+An example of project utilizing this API is app called [Slimfast Keto](https://slimfast.com/together-app) <br>
+Other applications can be found [here](https://spoonacular.com/food-api/apps) <br>
 
 
 ## Resources allocation
