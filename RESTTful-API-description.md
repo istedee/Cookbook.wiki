@@ -112,6 +112,7 @@ Describe at least two clients or services that could use your Web API. You must 
 ---
 
 One example for a client could be a digital recipe bank for chain restaurants. Recipes could be posted, modified and deleted in the API via POST, PUT and DELERE for the whole chain at once. In restaurants the employees the can get the recipe from the API and then could be displayed for referral and training situations. This could be easily used in a web browser and maintained centrally.
+
 Another use case could be a social media app focused on food where users can add, delete and modify their posts. Posts would be recipes with possibility to add pictures that could be liked. Posts from users would appear in a feed if users decide to have their posts public.
 This example could be written with Python and using Django.
 
