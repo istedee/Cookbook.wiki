@@ -62,8 +62,9 @@ A really short version of an overview for the RESTful Web API could be:
 
 Our API features functionality for an user to add recepies to a database and to get suggestions when searching for an ingredient. This way user can get new ideas on what to cook if they happen to have some left over ingredients in their drawers. Especially useful for students, since sometimes they have to get creative on what they cook. <br>
 <br>
-Users must log in to be able to add and search recepies and ingredients. 
-
+Users must log in to be able to add and search recepies and ingredients.
+These recepies are displayed in a feed from the client, depending if the recepies posted from users are private or not they may be viewed.  
+This could be applied to be a stand alone app or a website or just be integrated to a larger website. 
 ---
 
 
