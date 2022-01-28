@@ -60,7 +60,9 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: *Write your description here*
+Our API features functionality for an user to add recepies to a database and to get suggestions when searching for an ingredient. This way user can get new ideas on what to cook if they happen to have some left over ingredients in their drawers. Especially useful for students, since sometimes they have to get creative on what they cook. <br>
+<br>
+Users must log in to be able to add and search recepies and ingredients. 
 
 ---
 
