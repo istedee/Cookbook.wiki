@@ -138,6 +138,7 @@ This API provides user a way to search and analyze recepies using ”normal” l
 <br>
 The Spoonaculars Food API is based on REST.
 An example of project utilizing this API is app called [Slimfast Keto](https://slimfast.com/together-app) <br>
+<br>
 Other applications can be found [here](https://spoonacular.com/food-api/apps) <br>
 
 
