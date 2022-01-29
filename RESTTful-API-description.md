@@ -94,7 +94,11 @@ This section is important because it outlines the concepts that you will later i
 ---
 
 [[/images/relations.png|alt=diagram]]
+</details>
 
+In this API the user creates Recipes by creating ingredients and instructions, and merging them. Recipes have properties such as instructions, ingredients as a list of individual ingredients, creation date, user, time duration, difficulty, and so on. Every recipe is linked to a user so you can find every recipe of a user and a user of the recipe. Also single ingredients can be traced into a recipe, so one ingredient can have links to multiple recipes. Instructions consist of multiple objects that can also be linked to recipes.
+
+</details> 
 ---
 
 ## API uses
