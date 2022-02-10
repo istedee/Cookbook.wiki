@@ -120,6 +120,7 @@ One example for a client could be a digital recipe bank for chain restaurants. R
 Another use case could be a social media app focused on food where users can add, delete and modify their posts. Posts would be recipes with possibility to add pictures that could be liked. Posts from users would appear in a feed if users decide to have their posts public.
 This example could be written with Python and using Django.
 
+User-less service that could be implemented would be a service that recommends recipes for the user based on most used ingredients of the user.
 
 
 ## Related work
