@@ -62,7 +62,7 @@ A really short version of an overview for the RESTful Web API could be:
 
 Our API features functionality for an user to add recepies to a database and to get suggestions when searching for an ingredient. This way user can get new ideas on what to cook if they happen to have some left over ingredients in their drawers. Especially useful for students, since sometimes they have to get creative on what they cook. <br>
 <br>
-Users must log in to be able to add and search recepies and ingredients.
+Users must be authenticated to be able to add and search recepies and ingredients.
 These recepies are displayed in a feed from the client, depending if the recepies posted from users are private or not they may be viewed.  
 This could be applied to be a stand alone app or a website or just be integrated to a larger website. 
 
@@ -147,6 +147,7 @@ This API provides user a way to search and analyze recepies using ”normal” l
 <br>
 The Spoonaculars Food API is based on REST.
 An example of project utilizing this API is app called [Slimfast Keto](https://slimfast.com/together-app) <br>
+The app is meant for users to get access to different meal plans of low-carb and Keto diets. The app can offers different meals based on nutrition information and user preferences. The app is based on the Spoonacular API, which is used to obtain information from their database with the custom ruleset set by the user.
 <br>
 Other applications can be found [here](https://spoonacular.com/food-api/apps) <br>
 
