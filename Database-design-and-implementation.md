@@ -81,10 +81,35 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+| <b> Recipeingredient Table </b> | | | | | relationship to tables: <br> Recipe, Ingredient, Unit |
+| id | Integer | primary_key | Id of the recipe | Proxies certain recipe with ingredient information | ForeignKey recipe.id |
+| ingredient_id | Integer | primary_key | Id of the recipes ingredient | Proxies certain ingredient with this table | ForeignKey ingredient.id |
+| amount | Integer | | Amount of the ingredient within certain recipe |  | |
+| unit_id | Integer | primary_key | Specifies the unit, E.G "Cups" |  | ForeignKey unit.id |
+| | | | | | |
+| <b> Recipe table </b> | | | | | relationship to User table |
+| id | Integer | primary_key | Id of the recipe |  | |
+| user_id | Integer |  | Links user with certain recipe |  | ForeignKey user.id |
+| name | String | 64 characters, not nullable, unique | Name of the recipe |  | |
+| difficulty | String | 20 characters | Tells how difficult the recipe is to follow | is nullable | |
+| description | String | 2000 characters, not nullable | The recipe text | | |
+| | | | | | |
+| <b> User table </b> | | | | | |
+| id | Integer | primary_key | id of the user |  | |
+| name | String | 100 characters, not nullable | Name of the user | | |
+| address | String | 100 characters | Address of the user | is nullable | |
+| email | String | 100 characters, not nullable, unique | Email of the users | | |
+| password | String | 100 characters, not nullable | Password of the user | | |
+| | | | | | |
+| <b> Ingredient table </b> | | | | | |
+| id | Integer | primary_key | Id of the ingredient | | |
+| name | String | 100 characters | unique, not nullable | | |
+| | | | | | |
+| <b> Unit table </b> | | | | | |
+| id | Integer | primary_key | Id of the unit | | |
+| unit | String | not nullable | The used unit of the ingredient, E.G "cups" | | |
+| | | | | | |
+
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 [[https://github.com/istedee/Cookbook/blob/master/images/database_design.png|alt=database_diagram]]
