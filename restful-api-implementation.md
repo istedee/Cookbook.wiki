@@ -184,8 +184,14 @@ Write a short rationale of how URL converters are used, including your thoughts 
 </details>
 
 ---
+Our application uses URL converters to transform an URL part of the User and Recipe to useful python objects, which can be used better within the API without needing to strictly input all the info directly to the URL.
 
-:pencil2: *Write your text here*
+First converter is the Recipe converter, which gets the name of the Recipe from the URL and searches this Recipe by name from the database, and returns a Recipe object for the needing API routes. This is useful since this way a recipe can be searched with and id, while the user only needs to input a name.
+
+Second converter is the User converter, which as well is searched from the database with the name given in the URL.
+This as well gives the routes access to the User object, which can be useful, since it is not viable to for example input an user email directly to the URL if needed.
+
+The converters are useful in our use cases, and do not offer any serious trade offs. Of course this can be counter active if some parts of the system a user id is needed rather than the name, or vise versa, this could be confusing for the user when reading the documentation. Basically when changing the data format needed for the converter.
 
 ---
 
