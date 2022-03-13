@@ -153,7 +153,7 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: Uniform interface principle is followed with the use of standard URI so all resourced are identified. Our API also uses standard HTTP so all communication and actions are based on http methods get/put/post/delete.
 
 ---
 
@@ -199,8 +199,7 @@ Write a short description of your JSON schemas, including key decision making fo
 
 ---
 
-Our project utilizes schema validation. This is used to check the correctness of the posted information.
-The schemas contain required fields for each of the used database models that need to be inputted when creating a such object into the database. This way there wont be errors trying to insert some incomplete information to the database, but only containing the minimum required info, which rest can be inserted later.
+:pencil2: *Write your text here*
 
 ---
 
