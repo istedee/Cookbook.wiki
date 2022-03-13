@@ -199,7 +199,8 @@ Write a short description of your JSON schemas, including key decision making fo
 
 ---
 
-:pencil2: *Write your text here*
+Our project utilizes schema validation. This is used to check the correctness of the posted information.
+The schemas contain required fields for each of the used database models that need to be inputted when creating a such object into the database. This way there wont be errors trying to insert some incomplete information to the database, but only containing the minimum required info, which rest can be inserted later.
 
 ---
 
