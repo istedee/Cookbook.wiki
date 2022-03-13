@@ -153,9 +153,7 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-:pencil2: Uniform interface principle is followed with the use of standard URI so all resourced are identified. Our API also uses standard HTTP so all communication and actions are based on http methods get/put/post/delete. At this point
-
-Statelessness 
+:pencil2: Given principles are Uniform interface, Statelessness and Addressability. Uniform interface and Addressability principle is followed with the use of standard URI so all resourced are identified. They all have a unique identifier. Our API also uses standard HTTP so all communication and actions of the resources are based on http methods get/put/post/delete. At this point Statelessness is mostly followed. Requests are fulfilled that are given and resources are not isolated.
 
 ---
 
