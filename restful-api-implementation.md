@@ -56,9 +56,11 @@ A list of all implemented resources. Consider that you do not need to implement 
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
-
+|RecipeCollection       | "/api/recipes/"    |Collection of Recipes| get/post   | yes         |
+|RecipeItem             | "/api/recipes/<recipe:recipe>/" | Single recipe in a collection |get/put/delete | yes
+ UserRecipe             | "/api/<user:user>/<recipe:recipe>/" | a Single recipe of a certain user| get/put/delete | yes
+ UserRecipeCollection   |  "/api/<user:user>/ | Collection of recipes of a single user|get/post |yes 
+ 
 ---
 
 ## Basic implementation
