@@ -62,7 +62,8 @@ Include a state diagram of your application, in which each resource is a state. 
 
 ---
 
-:pencil2: *Draw here your state machine diagram*
+<img width="533" alt="Näyttökuva 2022-3-27 kello 21 25 52" src="https://user-images.githubusercontent.com/55876929/160295361-0223b214-839d-47c8-8e38-6bcc8ad0f85b.png">
+
 
 ---
 
