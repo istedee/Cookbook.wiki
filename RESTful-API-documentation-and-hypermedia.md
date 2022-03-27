@@ -101,6 +101,9 @@ For all resources you must cover:
 :pencil2: <strong>Put the link to your API documentation here</strong>
 
 https://github.com/istedee/Cookbook/blob/dl4/cookbook.yaml
+<br>
+For easier viewing it is recommended to use https://editor.swagger.io/ <br>
+And paste the contents of the documentation there for swagger to generate a page to view all the schemas and routes
 ---
 
 ## Hypermedia Implementation
