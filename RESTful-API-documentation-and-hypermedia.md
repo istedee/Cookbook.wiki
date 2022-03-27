@@ -100,7 +100,7 @@ For all resources you must cover:
 
 :pencil2: <strong>Put the link to your API documentation here</strong>
 
-
+https://github.com/istedee/Cookbook/blob/dl4/cookbook.yaml
 ---
 
 ## Hypermedia Implementation
