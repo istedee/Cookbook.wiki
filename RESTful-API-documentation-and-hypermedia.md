@@ -120,7 +120,8 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 
 ---
 
-:pencil2: <strong>Write your description here</strong>
+We chose to use MASON as our mediatype. It offers additional information for the hypermedia controls such as method. With additional infromation requests can be more precisely defined. We can also include JSON schema when MASON is used.
+Connectedness is not totally achieved because ingredients are isolated from the rest of the API. Both parts do achieve connectedness on their own because they do not possess isolation.
 
 
 ---
