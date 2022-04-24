@@ -154,7 +154,27 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
+* user menu <img width="734" alt="Näyttökuva 2022-4-24 kello 17 16 03" src="https://user-images.githubusercontent.com/55876929/164981136-7ff630fe-e048-4eb6-a0a4-69d0dd13e397.png">
+
+* user creation <img width="197" alt="Näyttökuva 2022-4-24 kello 17 17 17" src="https://user-images.githubusercontent.com/55876929/164981180-8874b9ad-a40b-49c3-a01c-35cd74e3ac16.png">
+
+* list users <img width="198" alt="Näyttökuva 2022-4-24 kello 17 17 24" src="https://user-images.githubusercontent.com/55876929/164981172-191205ea-17cf-42a6-a903-ee9458557b1c.png">
+
+* general user selection <img width="194" alt="Näyttökuva 2022-4-24 kello 17 17 44" src="https://user-images.githubusercontent.com/55876929/164981166-9a01afa0-ab04-4cc2-b3f1-6b5fbb7e4630.png">
+
+* recipe menu <img width="176" alt="Näyttökuva 2022-4-24 kello 17 18 25" src="https://user-images.githubusercontent.com/55876929/164981161-a095bb54-9058-4377-bbcf-ab270ac30ce5.png">
+
+* inspect recipe <img width="375" alt="Näyttökuva 2022-4-24 kello 17 20 24" src="https://user-images.githubusercontent.com/55876929/164981148-798459d1-fd07-4d31-abf4-092d9b0e6e02.png">
+
+* inspect recipe <img width="264" alt="Näyttökuva 2022-4-24 kello 17 18 40" src="https://user-images.githubusercontent.com/55876929/164981156-c1bfe2a7-0d34-4d6a-a9b0-4d88d789b89c.png">
+
+* list all recipes <img width="246" alt="Näyttökuva 2022-4-24 kello 17 32 34" src="https://user-images.githubusercontent.com/55876929/164981757-409036c9-9037-4667-92aa-96e487c8086f.png">
+
+* add recipe <img width="681" alt="Näyttökuva 2022-4-24 kello 17 36 54" src="https://user-images.githubusercontent.com/55876929/164981766-f4fa80ba-1b29-4516-93d4-b24b0b745d39.png">
+
+
+
+
 
 ---
 
