@@ -155,7 +155,7 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 :pencil2: 
 Our API has 6 resources that are used: RecipeCollection, RecipeItem, UserRecipe, UserRecipeCollection, RecipeIngredients and Ingredients and all of them are addressed with own URI. 
-Given principles are Uniform interface, Statelessness and Addressability. Uniform interface and Addressability principle is followed with the use of standard URI so all resourced are identified. Our resources are all unique as can be seen from the resource table. They all have a unique identifier. Our API also uses standard HTTP so all communication and actions of the resources are based on http methods get/put/post/delete. Responses from HTTP requests always have a status and a body.
+Given principles are Uniform interface, Statelessness and Addressability. Uniform interface and Addressability principle is followed with the use of standard URI so all resourced are identified. Our resources are all unique as can be seen from the resource table. They all have a unique identifier. Our API also uses standard HTTP so all communication and actions of the resources are based on http methods get/put/post/delete. Responses from HTTP requests always have a status and a body. <br> <br>
 The API conforms to Statelessness to level 3, as it implements Hypermedia controls, which return information of a request with unique links to requested content. For example, when requesting information of a User, the request contains information of the Users other records, such as recipes. And also one singular recipe of certain user can be retrieved with unique link to content.
 
 ---
