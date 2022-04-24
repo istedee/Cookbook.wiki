@@ -80,7 +80,10 @@ The structure of the client menu is divided to two parts. There is the "user" me
 
 In the user menu used resources are User collection and User item. When listing all users or creating new users client is using GET and POST methods of the User collection. When selecting a user for the next menu or deleting a user the User item methods are used.
 
-In the recipe menu the used resources are Recipe collection and Recipe item for similiar operations like in the user menu
+In the recipe menu the used resources are Recipe collection and Recipe item for similiar operations like in the user menu.
+
+![Blank diagram(1)](https://user-images.githubusercontent.com/55876929/164992391-e8f8682a-dc8e-40f8-b5aa-8275c498c850.png)
+
 
 ---
 
