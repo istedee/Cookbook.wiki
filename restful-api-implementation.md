@@ -56,12 +56,12 @@ A list of all implemented resources. Consider that you do not need to implement 
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|RecipeCollection       | "/api/recipes/"    |Collection of Recipes| get/post   | yes         |
-|RecipeItem             | "/api/recipes/<recipe:recipe>/" | Single recipe in a collection |get/put/delete | yes
- UserRecipe             | "/api/<user:user>/<recipe:recipe>/" | a Single recipe of a certain user| get/put/delete | yes
- UserRecipeCollection   |  "/api/<user:user>/" | Collection of recipes of a single user|get/post |yes 
- RecipeIngredients      | "/api/recipeingredients/" | Proxy to connect ingredients to recipe | get/post | yes
- Ingredients             | "/api/ingredients/" | used ingredients on recipes | get/post | yes
+|RecipeCollection       | /api/recipes/    |Collection of Recipes| get/post   | yes         |
+|RecipeItem             | /api/recipes/{recipe}/ | Single recipe in a collection |get/put/delete | yes
+ UserRecipe             | /api/{user}/{recipe}/ | a Single recipe of a certain user| get/put/delete | yes
+ UserRecipeCollection   | /api/{user}/ | Collection of recipes of a single user|get/post |yes 
+ RecipeIngredients      | /api/recipeingredients/ | Proxy to connect ingredients to recipe | get/post | yes
+ Ingredients            | /api/ingredients/ | used ingredients on recipes | get/post | yes
  
 ---
 
