@@ -82,6 +82,8 @@ In the user menu used resources are User collection and User item. When listing 
 
 In the recipe menu the used resources are Recipe collection and Recipe item for similiar operations like in the user menu.
 
+If the user wants to create a recipe for its cookbook and list all recipes, the case goes like this: user menu - (select) user - recipe menu - add recipe - recipes - recipe menu - exit recipe - user menu - exit
+
 ![Blank diagram(1)](https://user-images.githubusercontent.com/55876929/164992391-e8f8682a-dc8e-40f8-b5aa-8275c498c850.png)
 
 
