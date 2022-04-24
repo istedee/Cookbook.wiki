@@ -78,11 +78,11 @@ Provide a use case diagram of your application. For each case, specify which is 
 
 The structure of the client menu is divided to two parts. There is the "user" menu and "recipe" menu. The user menu is the first menu where you can create the user and select a user. You can also list created users and delete seleceted user. When you select user in the user menu you get to the recipe menu which is the "cookbook". In that menu you can create recipes, list all recipes where you will see minimal information about the recipes, inspect a certain recipe that offers complete information and you can also delete selected recipes.
 
-In the user menu used resources are User collection and User item. When listing all users or creating new users client is using GET and POST methods of the User collection. When selecting a user for the next menu or deleting a user the User item methods are used.
+In the user menu used resources are User collection and User item. When listing all users or creating new users client is using GET and POST methods of the User collection. When selecting a user for the next menu or deleting a user the User item GET and DELETE methods are used.
 
 In the recipe menu the used resources are Recipe collection and Recipe item for similiar operations like in the user menu.
 
-If the user wants to create a recipe for its cookbook and list all recipes, the case goes like this: user menu - (select) user - recipe menu - add recipe - recipes - recipe menu - exit recipe - user menu - exit
+If the user wants to create a recipe for its cookbook and list all recipes, the case goes like this: user menu - (select) user - recipe menu - add recipe - recipe menu - recipes - recipe menu - exit recipe - user menu - exit
 
 ![Blank diagram(1)](https://user-images.githubusercontent.com/55876929/164992391-e8f8682a-dc8e-40f8-b5aa-8275c498c850.png)
 
