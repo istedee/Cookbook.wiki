@@ -106,7 +106,9 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 ---
 
-:pencil2: *Add your diagrams here*
+![Screenshot from 2022-04-24 22-25-05](https://user-images.githubusercontent.com/55876791/164993121-104449dd-34f7-49b0-a4ab-c00d13d2ffb0.png)
+
+![Screenshot from 2022-04-24 22-25-13](https://user-images.githubusercontent.com/55876791/164993131-83d0bee6-8661-42df-ad8a-aa9236c525d9.png)
 
 ---
 
