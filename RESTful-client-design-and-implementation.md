@@ -74,13 +74,13 @@ Provide a use case diagram of your application. For each case, specify which is 
 ---
 
 
-:pencil2: Our client is a simple terminal client that allows the user to create a user and add recipes to user's cookbook. The structure of the client menu is divided to two parts. There is the "user" menu and "recipe" menu. The user menu is the first menu where you can create the user and select a user. You can also list created users and delete seleceted user. When you select user in the user menu you get to the recipe menu which is the "cookbook". In that menu you can create recipes, list all recipes where you will see minimal information about the recipes, inspect a certain recipe that offers complete information and you can also delete selected recipes.
+:pencil2: Our client is a simple terminal client that allows the user to create a user and add recipes to user's cookbook. In this application the API provides the pen and paper for your digital cookbook. Users that for example have a shared machine at home can write down their recipes and check them from the client afterwards. That way those recipes wont get lost and you know always who was the brilliant mind behind the recipe. Link relation are used in the client so there are no hard coded URLs written in the client except for the entrypoint and initializing the recipe menu.
+
+The structure of the client menu is divided to two parts. There is the "user" menu and "recipe" menu. The user menu is the first menu where you can create the user and select a user. You can also list created users and delete seleceted user. When you select user in the user menu you get to the recipe menu which is the "cookbook". In that menu you can create recipes, list all recipes where you will see minimal information about the recipes, inspect a certain recipe that offers complete information and you can also delete selected recipes.
 
 In the user menu used resources are User collection and User item. When listing all users or creating new users client is using GET and POST methods of the User collection. When selecting a user for the next menu or deleting a user the User item methods are used.
 
 In the recipe menu the used resources are Recipe collection and Recipe item for similiar operations like in the user menu
-
-In this application the API provides the pen and paper for your digital cookbook. Link relation are used in the client so there are no hard coded URLs written in the client except for the entrypoint and initializing the recipe menu.
 
 ---
 
